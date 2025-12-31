@@ -1,0 +1,40 @@
+Branch
+1.master
+2.devolop(developer)
+3.gh-pages(production)
+4.other_feture_banch
+new pull request create
+
+// 1st git command
+
+echo "#my first website">> README.md
+1.git initin
+2.git add .
+3.git commit -m "first commit"
+4.git remote add origin link
+5.git push -u origin master
+
+change korar por git command 
+1. git add .
+2. git commit -m "message"
+3. git push
+4. git pull
+
+other command
+1. git checkout -b branch_name
+2. git checkout develop
+3. git diff
+5. git config user.email
+6. git config user.name
+git config --global user.email"email name"
+git config --global user.name" name"
+git pull
+git branch -a
+git branch
+git checkout branch name
+
+git remote remove origin
+git remote
+
+
+git cheat sheet
